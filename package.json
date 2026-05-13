@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-webhook-relay",
+  "version": "1.0.0",
+  "description": "Relay webhook Meta WhatsApp → Make.com",
+  "main": "webhook-relay.js",
+  "scripts": {
+    "start": "node webhook-relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
